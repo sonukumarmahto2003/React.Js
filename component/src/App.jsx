@@ -1,0 +1,26 @@
+function App(){
+  return(
+    <div>
+      <h1>First Component</h1>
+      <Fruit/>
+      <Colors/>
+    </div>
+    
+  )
+}
+
+function Fruit(){
+  return(
+    <div>
+      <h1>Apple</h1>
+    </div>
+  )
+}
+
+function Colors(){
+  return(
+    <h1>Red Color</h1>
+  )
+}
+
+export default App;
